@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MyTube Front Page</title>
+<link rel="stylesheet" href="forside.css">
+</head>
+<body>
+
+<header>
+    <h1 onclick="window.scrollTo(0,0)">MyTube</h1>
+    <div class="search-bar">
+        <input type="text" placeholder="Search">
+        <button id="searchBtn">Search</button>
+    </div>
+    <div class="user-icon" id="darkModeBtn" title="Toggle Dark Mode"></div>
+</header>
+
+<div class="container">
+    <aside>
+        <a href="#">Home</a>
+        <a href="#">Trending</a>
+        <a href="#">Subscriptions</a>
+        <a href="#">Library</a>
+        <a href="#">History</a>
+    </aside>
+
+    <main>
+        <!-- 20 Video Cards with Thumbnails -->
+        <div class="video-card" data-url="video1.html">
+            <img src="71MdbEhbX3L._AC_UF350,350_QL80_.jpg" class="thumbnail" alt="Video Thumbnail">
+            <div class="video-info">
+                <div class="video-title">Learning HTML & CSS</div>
+                <div class="video-channel">My Channel</div>
+                <div class="video-views">1.2M views • 2 days ago</div>
+            </div>
+        </div>
+        <div class="video-card" data-url="video2.html">
+            <img src="anime-girl-3840x2160-15604.jpg" class="thumbnail" alt="Video Thumbnail">
+            <div class="video-info">
+                <div class="video-title">JavaScript Basics</div>
+                <div class="video-channel">My Channel</div>
+                <div class="video-views">980K views • 1 week ago</div>
+            </div>
+        </div>
+        <div class="video-card" data-url="video3.html">
+            <img src="pngtree-anime-girl-gamer-purple-hair-headphones-laptop-picture-image_16713676.jpg" class="thumbnail" alt="Video Thumbnail">
+            <div class="video-info">
+                <div class="video-title">CSS Animations Tutorial</div>
+                <div class="video-channel">My Channel</div>
+                <div class="video-views">500K views • 3 days ago</div>
+            </div>
+        </div>
+        <div class="video-card" data-url="video4.html">
+            <img src="Anime-Scenery-Wallpaper-for-Walls-710x488.jpg" class="thumbnail" alt="Video Thumbnail">
+            <div class="video-info">
+                <div class="video-title">React JS Crash Course</div>
+                <div class="video-channel">My Channel</div>
+                <div class="video-views">2M views • 1 month ago</div>
+            </div>
+        </div>
+        <div class="video-card" data-url="video5.html">
+            <img src="14Slhk.jpg" class="thumbnail" alt="Video Thumbnail">
+            <div class="video-info">
+                <div class="video-title">Advanced JavaScript Tips</div>
+                <div class="video-channel">My Channel</div>
+                <div class="video-views">750K views • 2 weeks ago</div>
+            </div>
+        </div>
+
+        <div class="video-card" data-url="video6.html">
+            <img src="71k9600LL3L._AC_UF894,1000_QL80_.jpg" class="thumbnail" alt="Video Thumbnail">
+            <div class="video-info">
+                <div class="video-title">Node.js Tutorial for Beginners</div>
+                <div class="video-channel">My Channel</div>
+                <div class="video-views">1.5M views • 1 month ago</div>
+            </div>
+        </div>
+        <div class="video-card" data-url="video7.html">
+            <img src="14Slhk.jpg" class="thumbnail" alt="Video Thumbnail">
+            <div class="video-info">
+                <div class="video-title">Understanding Flexbox</div>
+                <div class="video-channel">My Channel</div>
+                <div class="video-views">400K views • 4 days ago</div>
+            </div>
+        </div>
+        <div class="video-card" data-url="video8.html">
+            <img src="Anime-Girl-and-Dragon-Wallpaper-for-Wall-M.jpg" class="thumbnail" alt="Video Thumbnail">
+            <div class="video-info">
+                <div class="video-title">CSS Grid Crash Course</div>
+                <div class="video-channel">My Channel</div>
+                <div class="video-views">600K views • 2 weeks ago</div>
+            </div>
+        </div>
+        <div class="video-card" data-url="video9.html">
+            <img src="frieren-beyond-journey-s-end-video-game-igra-personazh-anime.jpg" class="thumbnail" alt="Video Thumbnail">
+            <div class="video-info">
+                <div class="video-title">Vue.js Basics</div>
+                <div class="video-channel">My Channel</div>
+                <div class="video-views">320K views • 1 week ago</div>
+            </div>
+        </div>
+        <div class="video-card" data-url="video10.html">
+            <img src="a-lakeside-walkway-with-beautiful-mountain-scenery-in-the-background-in-anime-style-vector.jpg" class="thumbnail" alt="Video Thumbnail">
+            <div class="video-info">
+                <div class="video-title">Python for Beginners</div>
+                <div class="video-channel">My Channel</div>
+                <div class="video-views">2.1M views • 2 months ago</div>
+            </div>
+        </div>
+        <div class="video-card" data-url="video11.html">
+            <img src="pink-sunset-anime-girl-desktop-wallpaper-cover.jpg" class="thumbnail" alt="Video Thumbnail">
+            <div class="video-info">
+                <div class="video-title">Django Crash Course</div>
+                <div class="video-channel">My Channel</div>
+                <div class="video-views">1.3M views • 3 weeks ago</div>
+            </div>
+        </div>
+        <div class="video-card" data-url="video12.html">
+            <img src="anime-girl-reflection-starry-night-jy.jpg" class="thumbnail" alt="Video Thumbnail">
+            <div class="video-info">
+                <div class="video-title">Responsive Web Design</div>
+                <div class="video-channel">My Channel</div>
+                <div class="video-views">550K views • 5 days ago</div>
+            </div>
+        </div>
+        <div class="video-card" data-url="video13.html">
+            <img src="boy-sits-rock-waterfall-anime-background-wallpaper-scene-peaceful-serene-sound-water-beauty-natural-326305618.webp" class="thumbnail" alt="Video Thumbnail">
+            <div class="video-info">
+                <div class="video-title">JavaScript DOM Manipulation</div>
+                <div class="video-channel">My Channel</div>
+                <div class="video-views">700K views • 2 weeks ago</div>
+            </div>
+        </div>
+        <div class="video-card" data-url="video14.html">
+            <img src="HD-wallpaper-cute-anime-computer-background-beautiful-best-available-for-cute-anime-computer-kawaii-anime.jpg" class="thumbnail" alt="Video Thumbnail">
+            <div class="video-info">
+                <div class="video-title">Git & GitHub Basics</div>
+                <div class="video-channel">My Channel</div>
+                <div class="video-views">900K views • 1 month ago</div>
+            </div>
+        </div>
+        <div class="video-card" data-url="video15.html">
+            <img src="177454.jpg" class="thumbnail" alt="Video Thumbnail">
+            <div class="video-info">
+                <div class="video-title">Bootstrap 5 Tutorial</div>
+                <div class="video-channel">My Channel</div>
+                <div class="video-views">480K views • 2 weeks ago</div>
+            </div>
+        </div>
+        <div class="video-card" data-url="video16.html">
+            <img src="piano_silhouette_space_156662_300x188.jpg" class="thumbnail" alt="Video Thumbnail">
+            <div class="video-info">
+                <div class="video-title">Sass for Beginners</div>
+                <div class="video-channel">My Channel</div>
+                <div class="video-views">350K views • 3 days ago</div>
+            </div>
+        </div>
+        <div class="video-card" data-url="video17.html">
+            <img src="Charming-high-resolution-Anime-Girl-wallpaper-showcasing-a-beautiful-character-with-an-enchanting-landscape-ideal-for-PC-users.jpg" class="thumbnail" alt="Video Thumbnail">
+            <div class="video-info">
+                <div class="video-title">TypeScript Crash Course</div>
+                <div class="video-channel">My Channel</div>
+                <div class="video-views">610K views • 1 week ago</div>
+            </div>
+        </div>
+        <div class="video-card" data-url="video18.html">
+            <img src="Pl6QHc.webp" class="thumbnail" alt="Video Thumbnail">
+            <div class="video-info">
+                <div class="video-title">Next.js Full Tutorial</div>
+                <div class="video-channel">My Channel</div>
+                <div class="video-views">800K views • 1 month ago</div>
+            </div>
+        </div>
+        <div class="video-card" data-url="video19.html">
+            <img src="360_F_835910270_khdHo5yY3ZiqVUJOPcQlDdcmI9ILohJz.jpg" class="thumbnail" alt="Video Thumbnail">
+            <div class="video-info">
+                <div class="video-title">React Hooks Deep Dive</div>
+                <div class="video-channel">My Channel</div>
+                <div class="video-views">1.1M views • 2 weeks ago</div>
+            </div>
+        </div>
+        <div class="video-card" data-url="video20.html">
+            <img src="1481780106-c10a4942c77d5d02a562cf5d3698423d.jpeg" class="thumbnail" alt="Video Thumbnail">
+            <div class="video-info">
+                <div class="video-title">Advanced CSS Tricks</div>
+                <div class="video-channel">My Channel</div>
+                <div class="video-views">520K views • 4 days ago</div>
+            </div>
+        </div>
+        <div class="video-card" data-url="video21.html">
+            <img src="images (3).jpg" class="thumbnail" alt="Video Thumbnail">
+            <div class="video-info">
+                <div class="video-title">Advanced CSS Tricks</div>
+                <div class="video-channel">My Channel</div>
+                <div class="video-views">120K views • 6 days ago</div>
+            </div>
+        </div>
+        <div class="video-card" data-url="video22.html">
+            <img src="anime-girl-cycle-4k-vc.jpg" class="thumbnail" alt="Video Thumbnail">
+            <div class="video-info">
+                <div class="video-title">Advanced CSS Tricks</div>
+                <div class="video-channel">My Channel</div>
+                <div class="video-views">955K views • 5 weeks ago</div>
+            </div>
+        </div>
+        <div class="video-card" data-url="video23.html">
+            <img src="neon-style-anime-house-by-the-beach-with-red-pink-sky-best-most-popular-free-download-wallpapers-for-macbook-pro-and-macbook-air-and-microsoft-windows-desktop-pcs-4k-07-12-2024-1733638275-hd-wallpaper.jpeg" class="thumbnail" alt="Video Thumbnail">
+            <div class="video-info">
+                <div class="video-title">Advanced CSS Tricks</div>
+                <div class="video-channel">My Channel</div>
+                <div class="video-views">520K views • 1 day ago</div>
+            </div>
+        </div>
+        <div class="video-card" data-url="video24.html">
+            <img src="4k-Aesthetic-Anime-Wallpaper-2023-scaled.jpg" class="thumbnail" alt="Video Thumbnail">
+            <div class="video-info">
+                <div class="video-title">Advanced CSS Tricks</div>
+                <div class="video-channel">My Channel</div>
+                <div class="video-views">1.7M views • 9 weeks ago</div>
+            </div>
+        </div>
+    </main>
+</div>
+
+<footer>
+    &copy; 2026 MyTube. All rights reserved.
+</footer>
+
+<script src="./index.js"></script>
+
+</body>
+</html>
